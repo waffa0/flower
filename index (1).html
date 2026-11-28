@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лепесток — букеты на заказ и доставка цветов</title>
+  <meta name="description" content="Лепесток — цветочный магазин с доставкой. Розы, тюльпаны и сезонные букеты от 1 890 ₽. Подбор цветов под бюджет, открытка с вашим текстом и согласование состава перед сборкой.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Лепесток">
+  <meta property="og:title" content="Лепесток — букеты на заказ и доставка цветов">
+  <meta property="og:description" content="Розы, тюльпаны, сезонные и авторские букеты. Подберём состав под бюджет и согласуем стоимость и время доставки.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": "Лепесток",
+    "description": "Цветочный магазин с доставкой. Розы, тюльпаны, сезонные цветы и букеты по референсу. Состав, стоимость и время доставки согласуются до сборки.",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Букеты с доставкой",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Букет роз"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Букет тюльпанов"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Сезонный букет"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Букет на заказ"}}
+      ]
+    }
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Лепесток, на главную"><span aria-hidden="true">✿</span> Лепесток</a>
+      <nav class="main-nav" aria-label="Основное меню">
+        <a href="#bouquets">Букеты</a>
+        <a href="#custom">На заказ</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <a class="button header-order" href="#order">Оставить заявку</a>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="overline">Цветочный магазин</p>
+          <h1 id="hero-title">Цветы<br>с&nbsp;доставкой</h1>
+          <p class="hero-lead">Розы, тюльпаны и сезонные букеты. Соберём по фото или подберём цветы под ваш бюджет.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#bouquets">Смотреть букеты <span aria-hidden="true">↘</span></a>
+            <a class="underlined" href="#delivery">Как проходит доставка</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <div class="image hero-image" role="img" aria-label="Флорист держит свежий букет из белых и розовых пионов"></div>
+          <figcaption><span>Пионы в бело-розовой гамме</span><a href="#custom">Букет по фото ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap advantages" aria-label="Преимущества магазина">
+      <div><h2>Под ваш бюджет</h2><p>Предложим состав и размер букета в указанной сумме.</p></div>
+      <div><h2>Замены по согласованию</h2><p>Если цветка нет в наличии, предложим замену до сборки.</p></div>
+      <div><h2>Открытка с вашим текстом</h2><p>Напишите пожелание в заявке, и мы вложим его в букет.</p></div>
+    </section>
+
+    <section class="wrap catalog section-space" id="bouquets" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">Выберите букет</h2>
+        <p>Выберите цветы из каталога или закажите композицию в своей цветовой гамме.</p>
+      </div>
+      <fieldset class="filters">
+        <legend class="visually-hidden">Фильтр по типу букета</legend>
+        <label><input type="radio" name="catalog-filter" value="all" checked><span>Все букеты</span></label>
+        <label><input type="radio" name="catalog-filter" value="mono"><span>Монобукеты</span></label>
+        <label><input type="radio" name="catalog-filter" value="mixed"><span>Сборные и на заказ</span></label>
+      </fieldset>
+      <div class="catalog-grid">
+        <article class="product" data-category="mono">
+          <div class="image product-image roses-image" role="img" aria-label="Розовые розы в светлой бумаге"></div>
+          <div class="product-body">
+            <h3>Букет роз</h3>
+            <p>Розы в однотонной упаковке. Оттенок и количество стеблей можно указать в заявке.</p>
+            <div class="product-bottom">
+              <span class="price">от 2 490 ₽</span>
+              <a class="button compact" href="#order" data-bouquet="Букет роз" aria-label="Выбрать букет роз">Выбрать <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-category="mono">
+          <div class="image product-image tulips-image" role="img" aria-label="Розовые тюльпаны со свежей зеленью"></div>
+          <div class="product-body">
+            <h3>Букет тюльпанов</h3>
+            <p>Тюльпаны одного оттенка или нескольких. Подойдёт для небольшого подарка.</p>
+            <div class="product-bottom">
+              <span class="price">от 1 890 ₽</span>
+              <a class="button compact" href="#order" data-bouquet="Букет тюльпанов" aria-label="Выбрать букет тюльпанов">Выбрать <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-category="mixed">
+          <div class="image product-image seasonal-image" role="img" aria-label="Сезонная композиция из розовых и белых цветов"></div>
+          <div class="product-body">
+            <h3>Сезонный букет</h3>
+            <p>Композиция из цветов в наличии. Состав меняется в зависимости от сезона.</p>
+            <div class="product-bottom">
+              <span class="price">от 2 790 ₽</span>
+              <a class="button compact" href="#order" data-bouquet="Сезонный букет" aria-label="Выбрать сезонный букет">Выбрать <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-category="mixed">
+          <div class="image product-image sunny-image" role="img" aria-label="Яркий сборный букет с оранжевыми и жёлтыми цветами"></div>
+          <div class="product-body">
+            <h3>Букет на заказ</h3>
+            <p>Соберём композицию по вашему фото, для конкретного повода или под заданную сумму.</p>
+            <div class="product-bottom">
+              <span class="price">По составу</span>
+              <a class="button compact" href="#order" data-bouquet="Букет на заказ" aria-label="Выбрать букет на заказ">Выбрать <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="custom-section section-space" id="custom" aria-labelledby="custom-title">
+      <div class="wrap custom-grid">
+        <div class="custom-copy">
+          <h2 id="custom-title">Букет<br>по вашему фото</h2>
+          <p>Пришлите ссылку на фото или опишите, какие цветы и оттенки вам нравятся. Подберём доступные цветы, обсудим упаковку и назовём итоговую цену.</p>
+          <a class="button primary" href="#order" data-bouquet="Букет на заказ">Заказать свой букет <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure>
+          <div class="image inspiration-image scarlet-image" role="img" aria-label="Букет глубокого красного цвета"></div>
+          <figcaption>Алые розы для особого случая</figcaption>
+        </figure>
+        <figure>
+          <div class="image inspiration-image studio-image" role="img" aria-label="Смешанный букет из оранжевых и жёлтых цветов"></div>
+          <figcaption>Сборный букет в тёплых тонах</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap section-space" id="delivery" aria-labelledby="delivery-title">
+      <div class="section-heading">
+        <h2 id="delivery-title">Заказ и доставка</h2>
+        <p>Адрес, доступное время и стоимость доставки подтверждаем после заявки.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="step-number" aria-hidden="true">01</span><h3>Выберите цветы</h3><p>Выберите букет в каталоге или опишите, какую композицию хотите.</p><a class="underlined" href="#bouquets">Перейти в каталог ↗</a></li>
+        <li><span class="step-number" aria-hidden="true">02</span><h3>Оставьте контакт</h3><p>Укажите удобный способ связи, дату и пожелания к заказу.</p><a class="underlined" href="#order">Открыть форму ↗</a></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Подтвердите заказ</h3><p>Мы уточним состав, стоимость и адрес. После подтверждения соберём букет.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap faq-section section-space" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Частые вопросы</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Сколько стоит букет?</summary>
+          <p>Тюльпаны стоят от 1 890 ₽, розы от 2 490 ₽, сезонный букет от 2 790 ₽. Точная сумма зависит от состава, размера и доставки. Мы подтвердим её до сборки.</p>
+        </details>
+        <details>
+          <summary>Можно ли оформить доставку на сегодня?</summary>
+          <p>Укажите дату и желаемое время в заявке. Возможность доставки зависит от наличия цветов и свободных интервалов курьера.</p>
+        </details>
+        <details>
+          <summary>Можно ли отправить букет в подарок?</summary>
+          <p>Да. Укажите, что это подарок, и добавьте текст открытки. Данные получателя и время доставки согласуем с вами отдельно.</p>
+        </details>
+        <details>
+          <summary>Что делать, если нужных цветов нет?</summary>
+          <p>Предложим замену в той же гамме и в согласованном бюджете. Окончательный состав утвердим с вами до сборки.</p>
+        </details>
+        <details>
+          <summary>Как ухаживать за букетом?</summary>
+          <p>Подрежьте стебли и уберите листья, которые окажутся в воде. Поставьте букет в чистую вазу вдали от батареи и солнца. Меняйте воду ежедневно.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="order section-space" id="order" aria-labelledby="order-title">
+      <div class="wrap order-grid">
+        <div class="order-intro">
+          <h2 id="order-title">Оставить<br>заявку</h2>
+          <p>Выберите букет и оставьте контакт. Мы согласуем заказ, стоимость и время доставки.</p>
+          <a class="underlined" href="#bouquets">Вернуться к букетам ↑</a>
+        </div>
+        <form id="order-form" class="order-form" method="post" accept-charset="UTF-8" action="https://script.google.com/macros/s/AKfycbzvK8M2b--E5W7jmf0R0N8kUbjATMEVhHY4cjhX4V1YhS12h6awlk-6WKTWAASayQszgA/exec">
+          <div class="form-row">
+            <label>Имя <input name="name" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться" required></label>
+            <label>Контакт <input name="contact" maxlength="120" placeholder="Телефон, Telegram или email" required></label>
+          </div>
+          <label>Букет
+            <select name="bouquet" required>
+              <option value="" disabled selected>Выберите из списка</option>
+              <option>Букет роз</option>
+              <option>Букет тюльпанов</option>
+              <option>Сезонный букет</option>
+              <option>Букет на заказ</option>
+            </select>
+          </label>
+          <label>Пожелания <span class="optional">(необязательно)</span>
+            <textarea name="message" rows="4" maxlength="1000" placeholder="Дата, бюджет, текст открытки или ссылка на фото"></textarea>
+          </label>
+          <button class="button primary" type="submit">Отправить заявку</button>
+          <p class="form-note">Откроется страница Google с результатом отправки.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <a class="brand" href="#top"><span aria-hidden="true">✿</span> Лепесток</a>
+      <nav aria-label="Меню внизу страницы">
+        <a href="#bouquets">Букеты</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#order">Оставить заявку</a>
+      </nav>
+      <a class="underlined" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
